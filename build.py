@@ -30,14 +30,13 @@ agent=case(AGENT,T1,'A new application that lets telecom care agents look up a c
  [('Role','Sole UX/UI designer'),('Year','2025, one year'),('Status','Live and ongoing'),('Worked with','Product, engineering, business analysts, QA')],
  band('What changed',nums([('32%','improvement in task completion rate'),('47%','less time to process an average order'),('95%','task success rate in testing'),('89%','positive feedback in the beta')])+'<p>The final quality review found no critical usability issues, and desktop and tablet offer the same features.</p>')
  +gallery('g1','Product details, prices and customer information are sample data.',[
- ('product-offer','Product offer','Plans available at the address, with monthly price and savings beside each one.'),
- ('add-ons','Add-ons','Optional equipment, grouped by type. The running total stays at the bottom.'),
- ('installation','Installation','Professional and self-install options compared in the same layout.'),
- ('customer-information','Customer information','A long form split into three steps, with one open at a time.'),
- ('tech-appointment','Technician appointment','A calendar and a week of arrival times, with contact and access notes below.'),
- ('order-review','Order review','What the agent must tell the customer, next to the charges it affects.'),
- ('order-confirmation','Order confirmation','The order number first, then charges and contact details.'),
- ('order-history','Order history','Orders expand in place to show services, appointment and agent details.')])
+ ('product-offer','Choose an offer','Each plan shows its price and savings in the same place, so agents can compare them at a glance.'),
+ ('offer-promotions','Apply promotions','The finished step folds into a one-line summary, and the running total stays in view.'),
+ ('add-ons','Add equipment','Quantities update the price on the card. A note tells the agent what the plan already includes.'),
+ ('cart-details','Check the cart','The cart opens over the current step, so agents can explain every charge without losing their place.'),
+ ('tech-appointment','Book the technician','Agents see a full week of arrival times and can offer another slot right away.'),
+ ('order-review','Review the order','Points to mention sit beside the charges, so nothing is missed before the order is placed.'),
+ ('order-history','Order history','In the dashboard, orders expand in place to show services, appointment and agent details.')])
  +band('The problem',points([
  ('Work was spread across systems','Agents had no single place to check an address, browse products, book an appointment, make a sale and see customer records.'),
  ('Screens had to hold a lot','Billing, services and order history all had to be there without overwhelming the agent.'),
@@ -88,7 +87,7 @@ clar=case(CL,T3,'A self-initiated design system for dashboards and productivity 
 def job(h,cls,pic,title,meta,desc,res): return f'<a class="job" href="#{h}"><div class="pic {cls}">{pic}</div><div><h3 style="font-size:clamp(24px,2.6vw,32px);line-height:1.15">{title}</h3><span class="meta">{meta}</span><p>{desc}</p><strong class="res">{res}</strong><span class="go">Read the case study</span></div></a>'
 home=f'''<div id="home">
 <section class="hero"><div class="in"><div class="copy"><p class="who">Sagar Benjamin, product designer in Toronto</p><h1 tabindex="-1">I make complex business tools simple to use.</h1><p>5+ years designing sales flows, dashboards and internal tools for telecom and public-sector retail, plus 2 years improving Alexa at Amazon.</p><div class="btns"><a class="btn" href="#work">View my work</a><a class="btn alt" href="{RESUME}" download>Download resume</a></div></div>
-<a class="scene" href="#{AGENT}" aria-label="Case study: {T1}"><img class="a" src="img/product-offer.webp" alt="Product offer screen from the agent sales flow"><img class="b" src="img/order-history.webp" alt="Order history screen from the agent dashboard"></a></div></section>
+<a class="scene" href="#{AGENT}" aria-label="Case study: {T1}"><img class="a" src="img/product-offer.webp" alt="Offer selection screen from the agent sales flow"><img class="b" src="img/order-history.webp" alt="Order history screen from the agent dashboard"></a></div></section>
 <section class="band" id="work"><div class="in"><h2>Selected work</h2><div class="jobs">
 {job(AGENT,'','<img src="img/order-history.webp" alt="Order history in the agent dashboard">',T1,'National telecom provider, 2025','One application for care agents to look up customers, sell internet and TV, and place orders.','47% less time to process an average order')}
 {job(PIM,'pim','<img src="img/product-catalogue-management.webp" alt="Product catalogue table">',T2,'Government-owned cannabis retailer, 2023','A secure internal tool that brought product data, vendors and pricing out of spreadsheets and email.','12+ modules for six user roles')}
